@@ -1,64 +1,56 @@
-# Pedro Van-Lume
+# Pedro Van-Lume Viana
 
-**Front-end Engineer & AI Application Engineer** — React · TypeScript · Next.js · Design System · RAG e sistemas multiagentes
+**Engenheiro de IA & Front-end** · Recife, Brasil (UTC−3) · Aberto a vagas remotas e projetos freelance
 
-Desenvolvedor front-end com mais de 4 anos construindo interfaces escaláveis baseadas em componentes, hoje com foco crescente em aplicações com LLM em produção. Bacharel em Ciência da Computação (UniFBV) e fundador da [DevLume](https://www.tiktok.com/@devlume__), software house com mais de 100 projetos entregues.
+Construo produtos com IA de ponta a ponta: pipelines de RAG e sistemas multiagentes no back-end, e as interfaces em React/Next.js que as pessoas realmente usam. 5 anos colocando software em produção, de plataformas de petróleo a SaaS de saúde.
 
----
+[Portfólio](vanlumedev.com) · [LinkedIn](https://linkedin.com/in/pedro-vanlume-0230551b9) · pedro.vvviana@gmail.com
 
-## Onde eu atuei
-
-**Engeman** — Front-end Developer · 2025–2026
-Único desenvolvedor front-end da equipe em sistemas para o setor de óleo e gás, usados na operação de 6 refinarias e 30 plataformas de petróleo. Participei de 20 dos 22 módulos do produto, mais de 15 construídos do zero, para uma base de 5 mil usuários com pico de 500 simultâneos. Defini padrões técnicos, revisei todas as PRs de front-end e ajudei a implantar Scrum na equipe.
-
-**O-PitBlast** — Front-end Developer · 2022–2023
-Único front-end de um time multidisciplinar em startup internacional de simulação 3D para mineração (Portugal). Liderei a unificação de projetos legados em uma interface única iniciada do zero, entregando 70% do escopo em 6 meses. Ambiente 100% em inglês — dailies, documentação e código.
-
-**DevLume** — Founder & Software Developer · 2021–hoje
-Software house própria: sistemas sob medida, SaaS e automações. Ownership completo de produto, arquitetura, desenvolvimento e deploy. Entre os projetos, uma página de vendas que gerou 25x de retorno sobre investimento em mídia ao cliente, e o LeveProMedico, SaaS de gestão clínica com design system próprio, testes com Jest e React Testing Library e arquitetura MVC.
+`IA Generativa` `LLM` `RAG` `Agentes de IA` `Multiagentes` `LangChain` `LangGraph` `OpenAI` `MCP` `React` `Next.js` `TypeScript` `Angular` `Python` `FastAPI` `Node.js` `NestJS` `PostgreSQL` `pgvector` `Docker`
 
 ---
 
-## Stack
+## O que eu construí
 
-**Front-end** — React, Next.js, TypeScript, Angular, Tailwind CSS, Vite, Redux
+**Engenharia de IA**
+- **Plataforma multiagente com RAG para petições trabalhistas**: orquestração com LangGraph, FastAPI + Pydantic, PostgreSQL + pgvector e front-end em Angular com contratos tipados compartilhados com o back-end. Migrei de funções serverless em Flask para um monólito modular em FastAPI ao perceber que a comunicação entre os agentes era coesa, não distribuída. Acelerei o processamento de documentos de 300 páginas (antes mais de 30 min) com chunking e embeddings em lote. *(projeto de cliente, sob NDA)*
+- **Closer**: plataforma multiempresa de pré-atendimento no WhatsApp em que agentes de IA qualificam leads uma pergunta por vez e repassam para humanos com resumo. Responde só com a base de conhecimento aprovada, não recebe preços e passa para humano se falhar. Mede latência, tokens e custo por conversa. *Agentes em Python/FastAPI, NestJS, Vue 3, PostgreSQL, Gemini.*
+- **LeveProMédico**: SaaS de saúde mental em que uma assistente de IA faz check-ins com pacientes entre as consultas e entrega ao médico resumos estruturados, métricas e alertas de crise em tempo real. *React 18, TypeScript, Redux Toolkit, Firebase, Stripe.*
+- **Lume**: assistente de voz que roda no computador, com palavra de ativação, transcrição com Whisper na GPU e voz com Piper, sem chave de API; a resposta do LLM chega em streaming e é quebrada em frases para a fala começar rápido. *Electron, React, Python.*
+- **Gerador de anúncios com IA e servidor MCP** que expõe o catálogo de produtos para agentes de IA, migrado de Express + SQLite para Next.js 16 serverless + Supabase. *OpenAI, Prisma, Zod.*
+- **Time de agentes de desenvolvimento**: um orquestrador que delega para agentes especialistas (arquitetura, front-end, back-end, banco, QA, segurança, performance), empacotado como plugins e usado para construir uma plataforma completa de ponta a ponta.
 
-**Arquitetura** — Design System, Micro Front-end, Clean Architecture, MVC, MVVM, Arquitetura Hexagonal
-
-**Testes** — Jest, React Testing Library, TDD, testes de componentes e regressão
-
-**IA aplicada** — Python, FastAPI, LangChain/LangGraph, RAG, OpenAI e LLM APIs, bancos vetoriais (pgvector, Pinecone, Weaviate), sistemas multiagentes
-
-**Back-end & dados** — Node.js, Java/Spring Boot, APIs REST, PostgreSQL, MongoDB, Supabase, Firebase
-
-**DevOps** — Docker, CI/CD, Azure DevOps, AWS
+**Engenharia front-end**
+- **Engeman** (óleo e gás, 2025–2026): responsável pelo front-end de um sistema usado em 6 refinarias e 30 plataformas de petróleo. Mais de 5.000 usuários, pico de 500 sessões simultâneas, mais de 15 dos 22 módulos construídos do zero, 100% dos PRs de interface revisados.
+- **O-Pitblast** (Portugal, 2022–2023): interface de um simulador 3D de mineração em time internacional, 100% em inglês. 70% de uma reescrita do zero entregue em 6 meses.
+- Micro frontends (Module Federation, Native Federation), design systems versionados em monorepo, Jest + React Testing Library, PageSpeed 90+.
+- Apps em produção com Next.js + Supabase: PWA de controle de qualidade com assinatura no touch e PDF gerado no servidor, sistema de gestão de obras com banco ajustado por teste de carga e comparador de consórcios alimentado por coletor em Playwright.
 
 ---
 
 ## Projetos públicos
 
-A maior parte do meu trabalho de cliente está sob NDA. Os repositórios abaixo são projetos próprios, abertos para demonstrar arquitetura e prática técnica.
+A maior parte do trabalho com clientes está sob NDA. Estes são projetos próprios, abertos para mostrar arquitetura e prática.
 
 | Projeto | O que é |
 |---|---|
-| **[Agent-IA-RAG-finance](https://github.com/PedroVViana/Agent-IA-RAG-finance)** | Plataforma multi-agente de análise financeira em FastAPI + LangGraph. Pipeline RAG sobre ChromaDB, orquestração por grafo com degradação graciosa, audit trail por execução e 104 testes. |
-| **[SistemaDeFila_Java](https://github.com/PedroVViana/SistemaDeFila_Java)** | Processamento assíncrono de jobs com Spring Boot, RabbitMQ e PostgreSQL. Clean Architecture em quatro camadas, fila durável e retry com 3 tentativas antes de marcar como `FAILED`. |
-| **[FinApp](https://github.com/PedroVViana/FinApp)** | App de finanças pessoais em React + TypeScript. Firebase Auth e Firestore com regras de segurança por usuário, dashboards com Recharts e assistente financeiro via OpenAI. · [Ver online](https://fin-app-lemon.vercel.app) |
-| **[BarberFlow Calendar](https://github.com/PedroVViana/barberflow-calendar)** | Agendamento para barbearias com dashboards por perfil, disponibilidade semanal e gestão de bloqueios. · [Ver online](https://barberflow-calendar.vercel.app) |
-| **[lib-devlume-pixel](https://github.com/PedroVViana/lib-devlume-pixel)** | Design system próprio em monorepo — biblioteca de componentes React em `packages/ui` com app de showcase. |
-| **[Skills-Devlume](https://github.com/PedroVViana/Skills-Devlume)** | DevKit: meu processo de desenvolvimento de produto codificado em skills de IA — discovery, briefing com cliente e levantamento de requisitos, com handoff estruturado entre etapas. |
+| [**FinanceAI**](https://github.com/PedroVViana/Agent-IA-RAG-finance) | Plataforma multiagente de análise financeira: FastAPI + LangGraph, RAG com ChromaDB, arquitetura em camadas, trilha de auditoria por execução, 104 testes. |
+| [**FinApp**](https://github.com/PedroVViana/FinApp) | App de finanças pessoais em React + TypeScript com regras de segurança no Firebase Auth/Firestore, assistente financeiro com OpenAI e fila de sincronização offline. [Ver online](https://fin-app-two.vercel.app) |
+| [**lib-devlume-pixel**](https://github.com/PedroVViana/lib-devlume-pixel) | Design system próprio em monorepo: biblioteca de componentes React + app de showcase. |
+| [**Skills-Devlume**](https://github.com/PedroVViana/Skills-Devlume) | Meu processo de desenvolvimento de produto codificado em skills de agentes de IA: discovery, briefing com cliente e levantamento de requisitos, com handoff estruturado entre as etapas. |
+| [**BarberFlow**](https://github.com/PedroVViana/barberflow-calendar) | Agendamento para barbearias: dashboards por perfil, disponibilidade semanal e bloqueios. [Ver online](https://barberflow-calendar.vercel.app) |
 
 ---
 
-## Formação
+## Stack
 
-Bacharelado em Ciência da Computação — Wyden UniFBV, Recife · 2019–2023
-Inglês B2 — leitura técnica, escrita e comunicação funcional
+**IA** · Python, FastAPI, Pydantic, LangChain, LangGraph, OpenAI API, Gemini, RAG, embeddings, pgvector, ChromaDB, MCP, engenharia de prompt
+**Front-end** · React, Next.js, TypeScript, Angular, Vue 3, RxJS, Redux, Tailwind CSS, shadcn/ui, Vite
+**Back-end e dados** · Node.js, NestJS, Java/Spring Boot, PostgreSQL, MongoDB, Supabase, Firebase, Prisma
+**Arquitetura** · Micro frontends, design systems, monólito modular, Clean Architecture, MVVM
+**Testes** · Jest, React Testing Library, Vitest, pytest
+**DevOps** · Docker, GitHub Actions, Azure DevOps, Vercel
 
----
+Estudando: fine-tuning de LLMs (LoRA/PEFT) e avaliação de respostas de LLM.
 
-## Contato
-
-- Portfólio — [pedro-van-lume-portfolio.vercel.app](https://pedro-van-lume-portfolio.vercel.app/)
-- LinkedIn — [in/pedro-vanlume-0230551b9](https://www.linkedin.com/in/pedro-vanlume-0230551b9/)
-- E-mail — pedro.vviana@hotmail.com
+**Formação** · Bacharelado em Ciência da Computação, Wyden UniFBV (2019–2023) · Inglês B2
